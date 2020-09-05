@@ -1,4 +1,4 @@
-To  ilustarte you our work-together process We found an awesome link from Rik van der Wardt:
+To  illustarte you our "work-together" process we found an awesome link from Rik van der Wardt:
 Thx that we are allowed to publish the english version!
 [Link to  german article]
 This is the    translation from the original german  text.
