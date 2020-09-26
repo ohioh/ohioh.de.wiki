@@ -44,6 +44,7 @@
   * [Calibration]()
 
 **User Interface**
+* [Browser Support]()
 * [Mobile First with CSS]()
 * [User Interface with CSS]()
 * [SIS Interface]()
