@@ -1,6 +1,14 @@
-### # Good introduction to understand BLE in android: 
-(The language is germany you can use the chrome translator function for your language)
+
+## Introduction:
+## Links&Videos:
 
 https://punchthrough.com/android-ble-guide/
 
 https://punchthrough.com/android-ble-development-tips/
+
+## Installation & preparation:
+## Usage:
+## Contributing:
+## Credits & Links:
+## Partners:
+## License:
