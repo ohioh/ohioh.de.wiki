@@ -29,6 +29,7 @@
 * [Helpful Links & Videos](https://github.com/ohioh/ohioh.de/wiki/Helpful-links-and-Videos)
 * [Chrome Dev Tools](https://github.com/ohioh/ohioh.de/wiki/ChromeDevTool)
 * [NPM Package List](https://github.com/ohioh/ohioh.de/wiki/NPM-Package-List)
+  * [Development & Production](https://github.com/ohioh/ohioh.de/wiki/Development-&-Production)
 * [React Native](https://github.com/ohioh/ohioh.de/wiki/React-Native)
 * [Git Rebase](https://github.com/ohioh/ohioh.de/wiki/Git-Rebase) 
 * [PWA](https://github.com/ohioh/ohioh.de/wiki/Progressive-Web-App)
@@ -50,7 +51,7 @@
   * [Typescript](https://github.com/ohioh/ohioh.de/wiki/Typescript)
 
 * [HTML](https://github.com/ohioh/ohioh.de/wiki/HTML)
-  * [CSS-SASS] (https://github.com/ohioh/ohioh.de/wiki/SASS-CSS)
+  * [CSS-SASS](https://github.com/ohioh/ohioh.de/wiki/SASS-CSS)
 * [MongoDB](https://github.com/ohioh/ohioh.de/wiki/MongoDB)
 * [Puppeteer](https://github.com/ohioh/ohioh.de/wiki/Puppeteer)
 * [Whisper Protocol](https://github.com/ohioh/ohioh.de/wiki/WhisperProtocol)
