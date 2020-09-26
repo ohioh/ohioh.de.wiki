@@ -35,7 +35,10 @@
 * [Javascript]()
   * [JsonDataSchema]()
   * [Lodash]()
-*[MongoDB]()
+  * [Document Object model]()
+  * [ES5vsES6]()
+* [MongoDB]()
+* [Puppeteer]()
 
 **User Interface**
 * [Mobile First with CSS]()
