@@ -45,9 +45,9 @@
   * [Events](https://github.com/ohioh/ohioh.de/wiki/Events)
   * [QR](https://github.com/ohioh/ohioh.de/wiki/QR-Code)
   * [Security](https://github.com/ohioh/ohioh.de/wiki/Security)
-  * [
 
 * [Javascript](https://github.com/ohioh/ohioh.de/wiki/Javascript)
+  * [Ajax] (https://github.com/ohioh/ohioh.de/wiki/Ajax)
   * [JsonData](https://github.com/ohioh/ohioh.de/wiki/JsonData)
   * [Lodash](https://github.com/ohioh/ohioh.de/wiki/Lodash)
   * [Document Object model](https://github.com/ohioh/ohioh.de/wiki/Document-Object-Model)
