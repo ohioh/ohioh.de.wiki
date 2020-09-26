@@ -14,6 +14,8 @@ https://github.com/TCNCoalition/TCN
 
 https://studyflix.de/informatik/rsa-verschlusselung-1608
 
+https://auth0.com/blog/
+
 ## Installation & preparation:
 ## Usage:
 ## Contributing:
