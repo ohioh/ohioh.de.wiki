@@ -1,6 +1,6 @@
-### Introduction to theWhisperProtocol:
+## Introduction:
 
-**Big THX to Marlinski first, he  published his awesome work at github:**
+Big THX to Marlinski first, he  published his awesome work at github:
 
 https://github.com/NodleCode/libwhisper-android
 # API-End of the Protocol:
@@ -8,7 +8,6 @@ For Testing in your coding experiences it can be helpfull to use: https://httpbi
 
 fetch('https://httpbin.org/ip') .then(function (response) { console.log(response); return response.json(); }) .then(function (data) { console.log(data); }) .catch(function (err) { console.log(err); });
 
-## Introduction:
 ## Links&Videos:
 ## Installation & preparation:
 ## Usage:
