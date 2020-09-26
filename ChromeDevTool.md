@@ -16,6 +16,14 @@ We want to show you that you can click on the Header-Picture ( or what ever is i
 
 
 
+## Introduction:
+## Links&Videos:
+## Installation & preparation:
+## Usage:
+## Contributing:
+## Credits & Links:
+## Partners:
+## License:
 
 
 
