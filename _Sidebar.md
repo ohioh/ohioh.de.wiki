@@ -20,11 +20,10 @@
 * [Temporary Contact numbers]()
 
 **Coding Basics**
+* [Beginners Guide]()
 * [Helpful Links]()
 * [Taging and parsing]()
 * [Calibration]()
-* [How to build APK]()
-* [Installation & preparation]()
 * [Git Rebase]()
 * [Usage]()
 * [PWA]()
@@ -35,6 +34,10 @@
   * [JsonDataSchema]()
   * [Lodash]()
 *[MongoDB]()
+
+**Usage**
+* [Installation & preparation]()
+* [How to build APK]()
 
 **User Interface**
 * [Mobile First with CSS]()
