@@ -6,6 +6,9 @@
 **Introduction of WIKI**
 * [Git Info](https://github.com/ohioh/ohioh.de/wiki/Git-Info)
 
+**Publications**
+* [Publication](https://github.com/ohioh/ohioh.de/wiki/Publications)
+
 **OHIOH Basics**
 * [Progressive Web APP](https://github.com/ohioh/ohioh.de/wiki/Progressive-Web-App)
 * [Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Bluetooth)
@@ -26,7 +29,6 @@
 * [Helpful Links & Videos](https://github.com/ohioh/ohioh.de/wiki/Helpful-links-and-Videos)
 * [Chrome Dev Tools](https://github.com/ohioh/ohioh.de/wiki/ChromeDevTool)
 * [NPM Package List](https://github.com/ohioh/ohioh.de/wiki/NPM-Package-List)
-  * [Development & Production](https://github.com/ohioh/ohioh.de/wiki/Development-&-Production)
 * [React Native](https://github.com/ohioh/ohioh.de/wiki/React-Native)
 * [Git Rebase](https://github.com/ohioh/ohioh.de/wiki/Git-Rebase) 
 * [PWA](https://github.com/ohioh/ohioh.de/wiki/Progressive-Web-App)
@@ -34,13 +36,21 @@
   * [Architecture](https://github.com/ohioh/ohioh.de/wiki/Architecture)
   * [Push Notification](https://github.com/ohioh/ohioh.de/wiki/Push-Notification)
   * [Strategy](https://github.com/ohioh/ohioh.de/wiki/Strategy)
+  * [Manifest](https://github.com/ohioh/ohioh.de/wiki/Mainfest)
 * [Javascript](https://github.com/ohioh/ohioh.de/wiki/Javascript)
   * [JsonData](https://github.com/ohioh/ohioh.de/wiki/JsonData)
   * [Lodash](https://github.com/ohioh/ohioh.de/wiki/Lodash)
   * [Document Object model](https://github.com/ohioh/ohioh.de/wiki/Document-Object-Model)
   * [ES5vsES6](https://github.com/ohioh/ohioh.de/wiki/ES5vsES6)
   * [Progressive Enhancement](https://github.com/ohioh/ohioh.de/wiki/Progressive-Enhancement)
+  * [Polyfill](https://github.com/ohioh/ohioh.de/wiki/Polyfil)
+  * [Minifier](https://github.com/ohioh/ohioh.de/wiki/Minifier)
+  * [Babel](https://github.com/ohioh/ohioh.de/wiki/Babel)
+  * [Jest](https://jestjs.io/)
+  * [Typescript](https://github.com/ohioh/ohioh.de/wiki/Typescript)
+
 * [HTML](https://github.com/ohioh/ohioh.de/wiki/HTML)
+  * [CSS-SASS] (https://github.com/ohioh/ohioh.de/wiki/SASS-CSS)
 * [MongoDB](https://github.com/ohioh/ohioh.de/wiki/MongoDB)
 * [Puppeteer](https://github.com/ohioh/ohioh.de/wiki/Puppeteer)
 * [Whisper Protocol](https://github.com/ohioh/ohioh.de/wiki/WhisperProtocol)
