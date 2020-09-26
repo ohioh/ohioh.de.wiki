@@ -28,12 +28,12 @@
 * [Git Rebase]()
 * [Usage]()
 * [PWA]()
- * [Service Worker]()
- * [Architecture]()
- * [Strategy]()
+  * [Service Worker]()
+  * [Architecture]()
+  * [Strategy]()
 * [Javascript]()
- * [JsonDataSchema]()
- * [Lodash]()
+  * [JsonDataSchema]()
+  * [Lodash]()
 *[MongoDB]()
 
 **User Interface**
