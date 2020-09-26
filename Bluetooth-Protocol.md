@@ -1,6 +1,6 @@
 ## Introduction:
 
-### ᛒlueᚼooth Measure Protocol:
+### ᛒlueᚼooth Protocol:
 BT-Specification from Bluetooth SIG Working Groups:
 https://www.bluetooth.com/specifications/bluetooth-core-specification/
 
