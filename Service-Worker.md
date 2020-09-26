@@ -1,19 +1,17 @@
 ## Introduction:
 
-## Service Worker:
-
-# Definition from Mozilla:
+### Definition from Mozilla:
 "A service worker is an event-driven worker registered against an origin and a path. It takes the form of a JavaScript file that can control the web-page/site that it is associated with, intercepting and modifying navigation and resource requests, and caching resources in a very granular fashion to give you complete control over how your app behaves in certain situations (the most obvious one being when the network is not available).
 
 A service worker is run in a worker context: it therefore has no DOM access, and runs on a different thread to the main JavaScript that powers your app, so it is non-blocking. It is designed to be fully async; as a consequence, APIs such as synchronous XHR and Web Storage can't be used inside a service worker.
 
 Service workers only run over HTTPS, for security reasons. Having modified network requests, wide open to man in the middle attacks would be really bad. In Firefox, Service Worker APIs are also hidden and cannot be used when the user is in private browsing mode."
 
-avaible for following browsers:
+available for following browsers:
 
 https:jakearchibald.github.io/isserviceworkerready/
 
-# ServiceWorker API:
+### ServiceWorker API:
 https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
 
 
@@ -22,12 +20,12 @@ The Service Workers make sure that only the needed JS-Files are used which are n
 
 Service Workers are only runing with https:. This means that only secure traffics from secure Hosts are allowed by default.
 
-## Architecture:
+#### Architecture:
 https://developer.mozilla.org/de/docs/Web/API/Service_Worker_API/Using_Service_Workers
 
 https://user-images.githubusercontent.com/49223724/92712028-67f57580-f359-11ea-9ac1-15e093099b5b.png
 
-## Strategies for ServiceWorkers:
+#### Strategies for ServiceWorkers:
 https://blog.bitsrc.io/5-service-worker-caching-strategies-for-your-next-pwa-app-58539f156f52
 # 1.Stale-While-Revalidate
 # 2.Cache first, then Network
@@ -35,7 +33,7 @@ https://blog.bitsrc.io/5-service-worker-caching-strategies-for-your-next-pwa-app
 # 4.Cache only
 # 5.Network only
 
-## Service Worker Lifecycle:
+#### Service Worker Lifecycle:
 https://dev.to/developertharun/the-service-worker-lifecycle-for-newbies-progressive-web-apps-4b51
 
 index.html ->(loads)-> app.js -> (register)-> ServiceWorker.js->(install)*-> Install Event from the cache. or *->(activated)->Activation Event->(backgrounded)-Y IDLE Mode ->(after time)-> terminated "sleeping" Rewake when Events are coming in
@@ -45,15 +43,15 @@ index.html ->(loads)-> app.js -> (register)-> ServiceWorker.js->(install)*-> Ins
 
 
 
-# Event: Source
+### Event: Source
 
-# Fetch-API: 
-Browser or Page-related JavaScript initiales a fetch like http request over the proxy-server.
+### Fetch-API: 
+Browser or Page-related JavaScript initializes a fetch like http request over the proxy-server.
 The only way how this will not happen is a normal xml-https Request or from packages like Axios that base on it.
 
 index.html ->(loads)-> app.js -> (register)-> Fetch Event triggers the ServiceWorker and wake it up.
 
-# Push Notification:
+### Push Notification:
 Like the communication way over the used Browser-Server. Our OHIOH Servers can communicate over this way with the Browser and the App at the device (to the client).
 This works on the Service Worker Thread.
 
@@ -61,71 +59,71 @@ This works on the Service Worker Thread.
 
 
 
-# Background Sync:
+### Background Sync:
 
 
 
-## Interfaces
-# Cache 
+### Interfaces
+#### Cache 
 Represents the storage for Request / Response object pairs that are cached as part of the ServiceWorker life cycle.
 
-# CacheStorage 
+#### CacheStorage 
 Represents the storage for Cache objects. It provides a master directory of all the named caches that a ServiceWorker can access, and maintains a mapping of string names to corresponding Cache objects.
 
-# Client 
+#### Client 
 Represents the scope of a service worker client. A service worker client is either a document in a browser context or a SharedWorker, which is controlled by an active worker.
 
-# Clients 
+#### Clients 
 Represents a container for a list of Client objects; the main way to access the active service worker clients at the current origin.
 
-# ExtendableEvent 
+#### ExtendableEvent 
 Extends the lifetime of the install and activate events dispatched on the ServiceWorkerGlobalScope, as part of the service worker lifecycle. This ensures that any functional events (like FetchEvent) are not dispatched to the ServiceWorker, until it upgrades database schemas, and deletes outdated cache entries, etc.
 
-# ExtendableMessageEvent 
+#### ExtendableMessageEvent 
 The event object of a ServiceWorkerGlobalScope/message_event event fired on a service worker (when a channel message is received on the ServiceWorkerGlobalScope from another context) — extends the lifetime of such events.
 
-# FetchEvent 
+#### FetchEvent 
 The parameter passed into the ServiceWorkerGlobalScope.onfetch handler, FetchEvent represents a fetch action that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker. It contains information about the request and resulting response, and provides the FetchEvent.respondWith() method, which allows us to provide an arbitrary response back to the controlled page.
 
-# InstallEvent 
-The parameter passed into the oninstall handler, the InstallEvent interface represents an install action that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker. As a child of ExtendableEvent, it ensures that functional events such as FetchEvent are not dispatched during installation.
+#### InstallEvent 
+The parameter passed into the on install handler, the InstallEvent interface represents an install action that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker. As a child of ExtendableEvent, it ensures that functional events such as FetchEvent are not dispatched during installation.
 
-# NavigationPreloadManager 
+#### NavigationPreloadManager 
 Provides methods for managing the preloading of resources with a service worker.
 
-# Navigator.serviceWorker
+#### Navigator.serviceWorker
 Returns a ServiceWorkerContainer object, which provides access to registration, removal, upgrade, and communication with the ServiceWorker objects for the associated document.
 
-# NotificationEvent 
-The parameter passed into the onnotificationclick handler, the NotificationEvent interface represents a notification click event that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker.
+#### NotificationEvent 
+The parameter passed into the on notification click handler, the NotificationEvent interface represents a notification click event that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker.
 
-# ServiceWorker 
+### ServiceWorker 
 Represents a service worker. Multiple browsing contexts (e.g. pages, workers, etc.) can be associated with the same ServiceWorker object.
-# ServiceWorkerContainer 
+### ServiceWorkerContainer 
 Provides an object representing the service worker as an overall unit in the network ecosystem, including facilities to register, unregister, and update service workers, and access the state of service workers and their registrations.
 
-# ServiceWorkerGlobalScope
+### ServiceWorkerGlobalScope
 Represents the global execution context of a service worker.
 
-# ServiceWorkerMessageEvent 
+### ServiceWorkerMessageEvent 
 Represents a message sent to a ServiceWorkerGlobalScope. Note that this interface is deprecated in modern browsers. Service worker messages will now use the MessageEvent interface, for consistency with other web messaging features.
 
-# ServiceWorkerRegistration 
+### ServiceWorkerRegistration 
 Represents a service worker registration.
 
-# ServiceWorkerState 
+### ServiceWorkerState 
 Associated with its ServiceWorker's state.
 
-# SyncEvent 
+### SyncEvent 
 The SyncEvent interface represents a sync action that is dispatched on the ServiceWorkerGlobalScope of a ServiceWorker.
 
-# SyncManager 
+### SyncManager 
 Provides an interface for registering and listing sync registrations.
 
-# WindowClient 
+### Windows Client 
 Represents the scope of a service worker client that is a document in a browser context, controlled by an active worker. This is a special type of Client object, with some additional methods and properties available.
 
-# Background Sync:
+### Background Sync:
 https://developers.google.com/web/updates/2015/12/background-sync
 https://ponyfoo.com/articles/backgroundsync
 
