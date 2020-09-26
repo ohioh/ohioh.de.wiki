@@ -70,5 +70,13 @@ The strength of the Spotify model is that on the one hand, employees with differ
 Apart from the Spotify model, there are also other methods by which large organisations can implement agile working methods. These include LeSS, SAFe and Nexus. Would you like to know more about these organisational models? Or are you interested in a workshop on how to implement Agile in fast growing organisations? Then please contact us by e-mail: info@agilescrumgroup.de
 
 
+## Introduction:
+## Links&Videos:
+## Installation & preparation:
+## Usage:
+## Contributing:
+## Credits & Links:
+## Partners:
+## License:
 
 
