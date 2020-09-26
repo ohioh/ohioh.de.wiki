@@ -15,6 +15,8 @@ We recognized that it can be helpful using next to your terminal the software
 2.Github Desktop to your private account
 
 ## Links&Videos:
+https://guides.github.com/
+
 ## Installation & preparation:
 ## Usage:
 
