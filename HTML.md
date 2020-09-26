@@ -7,3 +7,5 @@ https://developers.google.com/web/tools/workbox/
 https://react-bootstrap.github.io/
 
 https://www.creative-tim.com/blog/web-design/how-to-use-bootstrap-with-reactjs/
+
+https://www.w3schools.com/Html/html_filepaths.asp
