@@ -49,6 +49,11 @@ If you want to give your knowledge a try you can dive to following code:
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
 
+    <!-- Then Material JavaScript on top of Bootstrap JavaScript -->
+    <script src="js/material.min.js"></script>
+  </body>
+</html>
+
 ## Contributing:
 ## Credits & Links:
 ## Partners:
