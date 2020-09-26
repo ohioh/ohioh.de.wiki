@@ -29,11 +29,11 @@
 * [React native]()
 * [Git Rebase]() 
 * [PWA]()
-  * [Service Worker]()
   * [Architecture]()
+  * [Service Worker]()
   * [Strategy]()
-* [Taging and parsing]()
-c* [Javascript]()
+
+* [Javascript]()
   * [JsonDataSchema]()
   * [Lodash]()
   * [Document Object model]()
@@ -42,6 +42,7 @@ c* [Javascript]()
 * [MongoDB]()
 * [Puppeteer]()
 * [Whisper Protocol]()
+  * [Calibration]()
 
 **User Interface**
 * [Mobile First with CSS]()
