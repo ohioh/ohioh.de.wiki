@@ -14,6 +14,8 @@
 * [GAEN]()
  * [Certificate Verification Google]()
  * [Exposure Notification- APPLE]()
+* [GPS]()
+* [Wifi Based Positioning System]()
 * [Sensing]()
    * [Indoor positioning System]()
    * [Outdoor]()
@@ -35,14 +37,14 @@
   * [Lodash]()
 *[MongoDB]()
 
-**Usage**
-* [Installation & preparation]()
-* [How to build APK]()
-
 **User Interface**
 * [Mobile First with CSS]()
 * [User Interface with CSS]()
 * [SIS Interface]()
+
+**Usage**
+* [Installation & preparation]()
+* [How to build APK]()
 
 **Contributing**
 * [Join US]()
