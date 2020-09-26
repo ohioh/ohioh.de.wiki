@@ -54,6 +54,7 @@
 
 **Contributing**
 * [Join US]()
+* [How we work]()
 
 **Credits & License**
 * [Partners]()
