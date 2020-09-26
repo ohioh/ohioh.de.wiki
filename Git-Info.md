@@ -14,9 +14,11 @@ We recognized that it can be helpful using next to your terminal the software
 1.Gitkraken for the ohioh account 
 2.Github Desktop to your private account
 
+## Links&Videos:
+## Installation & preparation:
+## Usage:
 
-# How to use:
-use your terminal to handle your work
+Use your terminal to handle your work
 
 
 ### Definitions:
@@ -49,9 +51,6 @@ Actual Version
 GitHub branch 
 
 
-## Links&Videos:
-## Installation & preparation:
-## Usage:
 ## Contributing:
 ## Credits & Links:
 ## Partners:
