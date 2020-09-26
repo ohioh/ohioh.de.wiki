@@ -1,3 +1,6 @@
+## Introduction:
+## Links&Videos:
+
 https://www.npmjs.com/package/semver
 (https://github.com/npm/node-semver)
 
@@ -7,3 +10,11 @@ https://www.npmjs.com/package/express
 https://www.npmjs.com/package/firebase
 https://www.npmjs.com/package/firebase-tools
 (https://medium.com/dev-channel/learn-how-to-build-a-pwa-in-under-5-minutes-c860ad406ed)
+
+
+## Installation & preparation:
+## Usage:
+## Contributing:
+## Credits & Links:
+## Partners:
+## License:
