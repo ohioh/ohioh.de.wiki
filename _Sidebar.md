@@ -1,6 +1,6 @@
 
 **Welcome to Ohioh**
-* [Ohioh Repository]()
+* [Ohioh Repository](https://github.com/ohioh/ohioh.de/wiki/Ohioh-Repository)
 * [Open Source]()
 
 **Introduction of WIKI**
