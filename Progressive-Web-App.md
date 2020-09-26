@@ -13,6 +13,9 @@ Reliable: PWAs remain usable regardless of the quality of the network connection
 Installable: PWAs run in a stand-alone window rather than a browser tab and can therefore be launched like native applications. You can set PWAs as default settings, just like native applications.
  
 ## Links&Videos:
+
+https://awesomeopensource.com/projects/pwa
+
 ## Installation & preparation:
 ## Usage:
 ## Contributing:
