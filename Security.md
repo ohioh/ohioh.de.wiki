@@ -1,4 +1,12 @@
 ## Introduction:
+
+Useable Software Archtiecture:
+visually explained https://herbertograca.files.wordpress.com/2017/07/2010s-layered-architecture.png
+
+ISO/OSI-Model:
+
+https://de.wikipedia.org/wiki/OSI-Modell
+
 ## Links&Videos:
 
 https://blog.nviso.eu/2020/01/16/deep-dive-into-the-security-of-progressive-web-apps/
