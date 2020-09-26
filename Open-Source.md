@@ -5,7 +5,7 @@ On important step for beeing open source is to publish the source code. A lot of
 There is one other point that is important for us:
 
 
-# Complete transparency:
+### Complete transparency:
 
 This is possible with the progressive web app way that we follow.
 Befor you install something you can test in chromebrowser and lighthouse on a very deep way.You really see each traffic,
