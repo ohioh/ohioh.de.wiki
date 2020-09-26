@@ -1,7 +1,7 @@
 ## Introduction:
 ## Links&Videos:
 
-This link will show you on which broweser the OHIOH APPs are avaible:
+This link will show you on which browser the OHIOH APPs are available:
 https://caniuse.com/#feat=web-app-manifest
 
 https:jakearchibald.github.io/isserviceworkerready/
