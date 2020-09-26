@@ -58,6 +58,7 @@
   * [Babel](https://github.com/ohioh/ohioh.de/wiki/Babel)
   * [Jest](https://jestjs.io/)
   * [Typescript](https://github.com/ohioh/ohioh.de/wiki/Typescript)
+  * [Jquerry](https://github.com/ohioh/ohioh.de/wiki/Jquerry)
 * [HTML](https://github.com/ohioh/ohioh.de/wiki/HTML)
   * [CSS-SASS](https://github.com/ohioh/ohioh.de/wiki/SASS-CSS)
 * [MongoDB](https://github.com/ohioh/ohioh.de/wiki/MongoDB)
