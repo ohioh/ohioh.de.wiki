@@ -1,6 +1,6 @@
 ## Introduction:
 
-# ᛒlueᚼooth Measure Protocol:
+### ᛒlueᚼooth Measure Protocol:
 BT-Specification from Bluetooth SIG Working Groups:
 https://www.bluetooth.com/specifications/bluetooth-core-specification/
 
@@ -13,7 +13,7 @@ Long-range mode (Coded PHY) can be used for enhancing reliability
 You can switch between using the three PHYs: Coded PHY, 1M PHY, and 2M PHY on the fly during a connection
 (master –> slave vs. slave –> master).
 
-# Strategies in a function and case decision:
+### Strategies in a function and case decision:
 
 point-to-point, star, and mesh topologies
 
