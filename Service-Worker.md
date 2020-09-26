@@ -27,10 +27,15 @@ https://user-images.githubusercontent.com/49223724/92712028-67f57580-f359-11ea-9
 
 #### Strategies for ServiceWorkers:
 https://blog.bitsrc.io/5-service-worker-caching-strategies-for-your-next-pwa-app-58539f156f52
+
 1.Stale-While-Revalidate
+
 2.Cache first, then Network
+
 3.Network first, then Cache
+
 4.Cache only
+
 5.Network only
 
 #### Service Worker Lifecycle:
