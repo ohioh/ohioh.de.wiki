@@ -1,6 +1,9 @@
 ## Introduction:
 ## Links&Videos:
 
+TCN Core is written in Rust. Covid Watch made an awesome work to translate it: https://github.com/covidwatchorg/tcn-node
+
+
 https://en.wikipedia.org/wiki/TCN_Protocol
 
 https://github.com/Co-Epi
