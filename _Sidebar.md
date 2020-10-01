@@ -12,8 +12,8 @@
 **OHIOH Basics**
 * [Progressive Web APP](https://github.com/ohioh/ohioh.de/wiki/Progressive-Web-App)
 * [Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Bluetooth)
-* [Bluetooth protocol](https://github.com/ohioh/ohioh.de/wiki/Bluetooth-Protocol)
-* [Web Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Web-Bluetooth)
+  * [Bluetooth protocol](https://github.com/ohioh/ohioh.de/wiki/Bluetooth-Protocol)
+  * [Web Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Web-Bluetooth)
 * [GAEN](https://github.com/ohioh/ohioh.de/wiki/GAEN)
   * [Certificate Verification Google](https://github.com/ohioh/ohioh.de/wiki/Certification-Verification-Google)
   * [Exposure Notification- APPLE](https://github.com/ohioh/ohioh.de/wiki/Exposure-Notification---APPLE)
