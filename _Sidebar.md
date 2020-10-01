@@ -12,6 +12,8 @@
 **OHIOH Basics**
 * [Progressive Web APP](https://github.com/ohioh/ohioh.de/wiki/Progressive-Web-App)
 * [Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Bluetooth)
+  * [Introduction to Blootooth]()
+  * [ Introduction to BLE]()
   * [Bluetooth protocol](https://github.com/ohioh/ohioh.de/wiki/Bluetooth-Protocol)
   * [Web Bluetooth](https://github.com/ohioh/ohioh.de/wiki/Web-Bluetooth)
 * [GAEN](https://github.com/ohioh/ohioh.de/wiki/GAEN)
